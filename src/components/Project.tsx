@@ -33,16 +33,14 @@ function Project() {
             </span>
             Received the Dean's Award for Outstanding Project
           </span>
-          <ul className="project-description-list">
-            <li>
-              A serverless AI platform that classifies tasks automatically,
-              built on AWS with FastAPI and React.
-            </li>
-            <li>
-              Fine-tuned a DistilBERT model to hit 87% accuracy while cutting
-              Lambda execution time by 80% and carbon emissions by 90%.
-            </li>
-          </ul>
+          <p>
+            A serverless AI platform that classifies tasks automatically, built
+            on AWS with FastAPI and React.
+          </p>
+          <p>
+            Fine-tuned a DistilBERT model to hit 87% accuracy while cutting
+            Lambda execution time by 80% and carbon emissions by 90%.
+          </p>
         </div>
         <div className="project">
           <a
@@ -60,13 +58,11 @@ function Project() {
           >
             <h2>EV Charging Management System</h2>
           </a>
-          <ul className="project-description-list">
-            <li>
-              A full-stack platform for managing EV charging stations, built
-              with Django and React/Next.js. Deployed on AWS with Stripe
-              payments and secure user authentication via Cognito.
-            </li>
-          </ul>
+          <p>
+            A full-stack platform for managing EV charging stations, built with
+            Django and React/Next.js. Deployed on AWS with Stripe payments and
+            secure user authentication via Cognito.
+          </p>
         </div>
         <div className="project">
           {/* <a
@@ -85,13 +81,10 @@ function Project() {
           </a> */}
           <img src={mock03} className="zoom" alt="thumbnail" width="100%" />
           <h2>Data Processing and ML in the Cloud (GCP)</h2>
-          <ul className="project-description-list">
-            <li>
-              Processed 3,600 images on Google Cloud using PySpark and
-              TensorFlow. Optimized clustering and partitioning to cut execution
-              time by 22%.
-            </li>
-          </ul>
+          <p>
+            Processed 3,600 images on Google Cloud using PySpark and TensorFlow.
+            Optimized clustering and partitioning to cut execution time by 22%.
+          </p>
         </div>
       </div>
     </div>
