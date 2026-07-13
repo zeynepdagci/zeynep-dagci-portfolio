@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/zeynep-dagci-portfolio/static/css/main.50bc3f13.css",
+    "main.js": "/zeynep-dagci-portfolio/static/js/main.0dadc871.js",
+    "static/js/453.9415623e.chunk.js": "/zeynep-dagci-portfolio/static/js/453.9415623e.chunk.js",
+    "static/media/mock02.png": "/zeynep-dagci-portfolio/static/media/mock02.1896222ec5796a6b2579.png",
+    "static/media/mock01.png": "/zeynep-dagci-portfolio/static/media/mock01.75f7cbbc2becb01cda07.png",
+    "static/media/bg-light.png": "/zeynep-dagci-portfolio/static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/mock03.png": "/zeynep-dagci-portfolio/static/media/mock03.d084acf1c8714fd740ae.png",
+    "static/media/bg-dark.png": "/zeynep-dagci-portfolio/static/media/bg-dark.5196b126e6b05a674f56.png",
+    "static/media/zeynep.png": "/zeynep-dagci-portfolio/static/media/zeynep.6cc86fddbc8842e5c25e.png",
+    "static/media/university-of-london-logo.png": "/zeynep-dagci-portfolio/static/media/university-of-london-logo.ffed79adb2af71b5b33a.png",
+    "static/media/sabanci-logo.png": "/zeynep-dagci-portfolio/static/media/sabanci-logo.a0cd619ffc2e969bced9.png",
+    "index.html": "/zeynep-dagci-portfolio/index.html",
+    "main.50bc3f13.css.map": "/zeynep-dagci-portfolio/static/css/main.50bc3f13.css.map",
+    "main.0dadc871.js.map": "/zeynep-dagci-portfolio/static/js/main.0dadc871.js.map",
+    "453.9415623e.chunk.js.map": "/zeynep-dagci-portfolio/static/js/453.9415623e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.50bc3f13.css",
+    "static/js/main.0dadc871.js"
+  ]
+}
