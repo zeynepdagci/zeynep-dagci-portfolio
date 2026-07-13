@@ -117,11 +117,11 @@ function Expertise() {
             </div>
           </div>
         </div>
-        <div className="skills-footer">
+        {/* <div className="skills-footer">
           <a href="#skills" className="skills-link">
             You can find all skills below ↓
           </a>
-        </div>
+        </div> */}
       </div>
     </div>
   );
